@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node server.js)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(echo \"Hello, this is a test file.\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/upload -F \"file=@/tmp/test.txt\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/upload)",
+      "Bash(curl -s http://localhost:3000/api/files/nonexistent.txt)",
+      "Bash(kill %1)"
+    ]
+  }
+}
